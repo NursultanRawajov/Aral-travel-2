@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="kaa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aral Travel | Aral menen sayaxat etiń</title>
+    <meta name="description" content="Aral Travel menen Aral boylap sayaxat.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+    <header class="hero">
+        <nav class="nav container">
+            <a href="#"><img src="./img/Logo.svg" alt="Aral Travel"></a>
+            <ul class="nav__links">
+                <li><a href="#about">Company</a></li>
+                <li><a href="#about">About us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero__content container">
+            <h1>Aral Travel menen sayaxat etiń!</h1>
+            <a class="btn" href="#about">Buyırtpa beriw</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="about container" id="about">
+            <img class="about__img" src="./img/main.img.jpg" alt="Aral boyındaǵı sayaxat" loading="lazy">
+            <div>
+                <h2>Qosımsha maǵlıwmat</h2>
+                <p>Бренд входит в крупный международный холдинг и имеет официальные представительства и партнерские офисы во многих регионах.</p>
+                <p>Мы помогаем спланировать путешествие и сопровождаем вас на всём маршруте.</p>
+                <a class="btn" href="#contact">Buyırtpa beriw</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="footer__inner container">
+            <p class="footer__text">Jazılıń, sizlerdi sayaxat kútpekte!</p>
+            <div>
+                <a href="https://instagram.com" target="_blank" rel="noopener">
+                    <img src="./img/instagram.svg" alt="Instagram" width="32" height="32">
+                </a>
+                <p>&copy; 2026 Aral Travel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
